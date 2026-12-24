@@ -1,7 +1,7 @@
 # Reliability lab for Agent Substrate
 
 Portfolio project plan, saved 23 December 2026.
-Status: **plan only, nothing built or tested yet.**
+Status: **phase 1 done.**
 
 To continue in a new session, attach this file and say:
 "Read this plan and guide me through phase 1, one step at a time."
@@ -46,12 +46,12 @@ Don't add anything else before this is published.
 
 ## Phase 1: Get it running
 
-- [ ] Create the repo and commit this plan
-- [ ] Install Substrate on kind (commands at the end)
-- [ ] Run the counter demo: send requests, suspend, resume, check the count continues
-- [ ] Run the parking demo with 4 actors on 2 workers
-- [ ] Write one script that creates the lab and one that deletes it
-- [ ] Write down the Substrate commit, Kubernetes version, CPU and memory used
+- [x] Create the repo and commit this plan
+- [x] Install Substrate on kind (commands at the end)
+- [x] Run the counter demo: send requests, suspend, resume, check the count continues
+- [x] Run the parking demo with 4 actors on 2 workers
+- [x] Write one script that creates the lab and one that deletes it
+- [x] Write down the Substrate commit, Kubernetes version, CPU and memory used
 
 **Done when:** I can delete everything and rebuild it with one command.
 **Learn:** what each component does, in my own words.
