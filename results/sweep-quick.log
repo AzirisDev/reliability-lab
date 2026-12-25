@@ -1,0 +1,105 @@
+##### round 1 of 1, 4 actors, 14:38:16 UTC
+== preparing 4 actors
+== 4 actors, 2 workers, 180s, rest 10s, awake 1s
+== results
+        requests: 67
+              ok: 67
+     success_pct: 100.0
+        under_1s: 66
+    under_1s_pct: 98.51
+          p50_ms: 189
+          p95_ms: 295
+          max_ms: 1248
+    idle_cpu_pct: 90
+  suspend_failed: 0
+##### round 1 of 1, 8 actors, 14:41:50 UTC
+== preparing 8 actors
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+== 8 actors, 2 workers, 180s, rest 10s, awake 1s
+== results
+        requests: 128
+              ok: 128
+     success_pct: 100.0
+        under_1s: 115
+    under_1s_pct: 89.84
+          p50_ms: 194
+          p95_ms: 1258
+          max_ms: 2738
+    idle_cpu_pct: 88
+  suspend_failed: 0
+##### round 1 of 1, 12 actors, 14:45:24 UTC
+== preparing 12 actors
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+== 12 actors, 2 workers, 180s, rest 10s, awake 1s
+== results
+        requests: 190
+              ok: 190
+     success_pct: 100.0
+        under_1s: 153
+    under_1s_pct: 80.53
+          p50_ms: 263
+          p95_ms: 2754
+          max_ms: 4146
+    idle_cpu_pct: 86
+  suspend_failed: 0
+##### round 1 of 1, 16 actors, 14:49:01 UTC
+== preparing 16 actors
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+== 16 actors, 2 workers, 180s, rest 10s, awake 1s
+== results
+        requests: 236
+              ok: 231
+     success_pct: 97.88
+        under_1s: 162
+    under_1s_pct: 70.13
+          p50_ms: 520
+          p95_ms: 3280
+          max_ms: 5139
+    idle_cpu_pct: 84
+  suspend_failed: 0
+##### round 1 of 1, 32 actors, 14:52:41 UTC
+== preparing 32 actors
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+Warning: no --token-file given; acting as the shared identity system:serviceaccount:ate-system:ate-client rather than as yourself. Pass --token-file to act as yourself.
+== 32 actors, 2 workers, 180s, rest 10s, awake 1s
+== results
+        requests: 425
+              ok: 265
+     success_pct: 62.35
+        under_1s: 114
+    under_1s_pct: 43.02
+          p50_ms: 1306
+          p95_ms: 4299
+          max_ms: 5343
+    idle_cpu_pct: 77
+  suspend_failed: 0
+| Actors | Workers | Rest / awake | Runs | Requests | Success | Wakes under 1 s | p95 per run | Longest | Idle CPU | Meets SLOs? |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 4 | 2 | 10 s / 1 s | 1 | 67 | 100.00% | 98.51% | 0.29 s | 1.25 s | 90% | Yes |
+| 8 | 2 | 10 s / 1 s | 1 | 128 | 100.00% | 89.84% | 1.26 s | 2.74 s | 88% | Misses SLO 2 |
+| 12 | 2 | 10 s / 1 s | 1 | 190 | 100.00% | 80.53% | 2.75 s | 4.15 s | 86% | Misses SLO 2 |
+| 16 | 2 | 10 s / 1 s | 1 | 236 | 97.88% | 70.13% | 3.28 s | 5.14 s | 84% | Misses SLO 1, SLO 2 |
+| 32 | 2 | 10 s / 1 s | 1 | 425 | 62.35% | 43.02% | 4.30 s | 5.34 s | 77% | Misses SLO 1, SLO 2 |
