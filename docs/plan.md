@@ -1,7 +1,7 @@
 # Reliability lab for Agent Substrate
 
 Portfolio project plan, saved 23 December 2026.
-Status: **phase 1 done.**
+Status: **phase 2 done.**
 
 To continue in a new session, attach this file and say:
 "Read this plan and guide me through phase 1, one step at a time."
@@ -58,10 +58,10 @@ Don't add anything else before this is published.
 
 ## Phase 2: See what is happening
 
-- [ ] Open the Prometheus that the kind install already includes
-- [ ] Add Grafana with the dashboard stored as code
-- [ ] Find the metrics below and write down their exact names in my cluster
-- [ ] Build one dashboard: requests, failures, wake time, workers in use, parked requests
+- [x] Open the Prometheus that the kind install already includes
+- [x] Add Grafana with the dashboard stored as code
+- [x] Find the metrics below and write down their exact names in my cluster
+- [x] Build one dashboard: requests, failures, wake time, workers in use, parked requests
 
 | Question | Metric to look for |
 |---|---|

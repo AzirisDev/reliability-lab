@@ -4,6 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 source ./lab.env
+LAB="$PWD"
 SRC="${SUBSTRATE_DIR:-$HOME/substrate}"
 
 if [ ! -d "$SRC" ]; then
@@ -26,6 +27,9 @@ go run ./cmd/ate-setup deploy demo parking
 for id in p1 p2 p3 p4; do
   kubectl ate create actor "$id" -a ate-demo-parking --template parking
 done
+
+kubectl apply -k "$LAB/monitoring"
+kubectl -n monitoring rollout status deployment/grafana --timeout=5m
 
 kubectl ate get actors -a ate-demo-parking
 echo "Lab ready in $((SECONDS / 60))m $((SECONDS % 60))s"
