@@ -1,0 +1,38 @@
+##### round 1 of 2, 8 actors, 15:37:45 UTC
+== preparing 8 actors
+== 8 actors, 2 workers, 240s, rest 10s, awake 1s
+== results
+        requests: 172
+              ok: 172
+     success_pct: 100.0
+        under_1s: 159
+    under_1s_pct: 92.44
+          p50_ms: 197
+          p95_ms: 1304
+          max_ms: 2938
+    idle_cpu_pct: 88
+  suspend_failed: 0
+##### round 2 of 2, 8 actors, 15:42:15 UTC
+== preparing 8 actors
+== 8 actors, 2 workers, 240s, rest 10s, awake 1s
+== results
+        requests: 165
+              ok: 165
+     success_pct: 100.0
+        under_1s: 154
+    under_1s_pct: 93.33
+          p50_ms: 189
+          p95_ms: 1209
+          max_ms: 2405
+    idle_cpu_pct: 88
+  suspend_failed: 0
+| Actors | Workers | Rest / awake | Runs | Requests | Success | Wakes under 1 s | p95 per run | Longest | Idle CPU | Meets SLOs? |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 4 | 2 | 10 s / 1 s | 1 | 67 | 100.00% | 98.51% | 0.29 s | 1.25 s | 90% | Yes |
+| 5 | 2 | 10 s / 1 s | 2 | 209 | 100.00% | 97.13% | 0.29-0.80 s | 1.56 s | 90% | Yes |
+| 6 | 2 | 10 s / 1 s | 2 | 246 | 100.00% | 98.78% | 0.52-0.57 s | 1.20 s | 89% | Yes |
+| 7 | 2 | 10 s / 1 s | 2 | 291 | 100.00% | 97.59% | 0.71-0.74 s | 1.78 s | 89% | Yes |
+| 8 | 2 | 10 s / 1 s | 3 | 465 | 100.00% | 92.04% | 1.21-1.30 s | 2.94 s | 88% | Misses SLO 2 |
+| 12 | 2 | 10 s / 1 s | 1 | 190 | 100.00% | 80.53% | 2.75 s | 4.15 s | 86% | Misses SLO 2 |
+| 16 | 2 | 10 s / 1 s | 1 | 236 | 97.88% | 70.13% | 3.28 s | 5.14 s | 84% | Misses SLO 1, SLO 2 |
+| 32 | 2 | 10 s / 1 s | 1 | 425 | 62.35% | 43.02% | 4.30 s | 5.34 s | 77% | Misses SLO 1, SLO 2 |

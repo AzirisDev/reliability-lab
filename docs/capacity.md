@@ -12,3 +12,8 @@ for about 10 seconds (5 to 15). The result only applies to agents like these.
 - SLO 2 should fail earlier, because agents sometimes arrive together.
 - My guess for the first tested size that misses SLO 2: **8 agents**.
 - Claude's guess: 12 agents.
+
+## Second prediction, after the quick look
+
+The quick look (one 3-minute run per size) passed at 4 agents and missed SLO 2
+at 8. Both our guesses for the largest size that still passes: **6 agents**.

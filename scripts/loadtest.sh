@@ -2,6 +2,7 @@
 # Run one load test and add one line to results/capacity.csv.
 # Usage: scripts/loadtest.sh ACTORS [DURATION_SECONDS]
 # Optional: REST=10 AWAKE=1 (seconds)
+#   CSV=results/other.csv SETUP="name"  write to another file, with a setup column
 set -euo pipefail
 cd "$(dirname "$0")/.."
 source ./lab.env
@@ -14,7 +15,8 @@ AWAKE="${AWAKE:-1}"
 SPACE=ate-demo-parking
 K6_IMAGE=grafana/k6:2.4.0
 RUN="$(date -u +%Y%m%dT%H%M%SZ)-a${ACTORS}"
-CSV=results/capacity.csv
+CSV="${CSV:-results/capacity.csv}"
+export SETUP="${SETUP:-}"
 TMP="$(mktemp -d)"
 mkdir -p results/raw
 
@@ -84,6 +86,8 @@ row = {
     "p95_ms": r["p95_ms"], "max_ms": r["max_ms"], "idle_cpu_pct": idle,
     "suspend_failed": r["suspend_failed"],
 }
+if os.environ["SETUP"]:
+    row["setup"] = os.environ["SETUP"]
 new = not os.path.exists(path)
 with open(path, "a", newline="") as f:
     w = csv.DictWriter(f, row, lineterminator="\n")

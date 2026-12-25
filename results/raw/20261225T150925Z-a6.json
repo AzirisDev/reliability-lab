@@ -1,0 +1,9 @@
+{
+  "requests": 123,
+  "ok": 123,
+  "under_1s": 121,
+  "p50_ms": 184,
+  "p95_ms": 568,
+  "max_ms": 1197,
+  "suspend_failed": 0
+}

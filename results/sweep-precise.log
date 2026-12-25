@@ -1,0 +1,94 @@
+##### round 1 of 2, 5 actors, 15:04:49 UTC
+== preparing 5 actors
+== 5 actors, 2 workers, 240s, rest 10s, awake 1s
+== results
+        requests: 107
+              ok: 107
+     success_pct: 100.0
+        under_1s: 102
+    under_1s_pct: 95.33
+          p50_ms: 191
+          p95_ms: 799
+          max_ms: 1564
+    idle_cpu_pct: 90
+  suspend_failed: 0
+##### round 1 of 2, 6 actors, 15:09:25 UTC
+== preparing 6 actors
+== 6 actors, 2 workers, 240s, rest 10s, awake 1s
+== results
+        requests: 123
+              ok: 123
+     success_pct: 100.0
+        under_1s: 121
+    under_1s_pct: 98.37
+          p50_ms: 184
+          p95_ms: 568
+          max_ms: 1197
+    idle_cpu_pct: 89
+  suspend_failed: 0
+##### round 1 of 2, 7 actors, 15:13:56 UTC
+== preparing 7 actors
+== 7 actors, 2 workers, 240s, rest 10s, awake 1s
+== results
+        requests: 143
+              ok: 143
+     success_pct: 100.0
+        under_1s: 140
+    under_1s_pct: 97.9
+          p50_ms: 184
+          p95_ms: 713
+          max_ms: 1777
+    idle_cpu_pct: 89
+  suspend_failed: 0
+##### round 2 of 2, 5 actors, 15:18:29 UTC
+== preparing 5 actors
+== 5 actors, 2 workers, 240s, rest 10s, awake 1s
+== results
+        requests: 102
+              ok: 102
+     success_pct: 100.0
+        under_1s: 101
+    under_1s_pct: 99.02
+          p50_ms: 180
+          p95_ms: 289
+          max_ms: 1306
+    idle_cpu_pct: 90
+  suspend_failed: 0
+##### round 2 of 2, 6 actors, 15:23:03 UTC
+== preparing 6 actors
+== 6 actors, 2 workers, 240s, rest 10s, awake 1s
+== results
+        requests: 123
+              ok: 123
+     success_pct: 100.0
+        under_1s: 122
+    under_1s_pct: 99.19
+          p50_ms: 181
+          p95_ms: 524
+          max_ms: 1067
+    idle_cpu_pct: 89
+  suspend_failed: 0
+##### round 2 of 2, 7 actors, 15:27:35 UTC
+== preparing 7 actors
+== 7 actors, 2 workers, 240s, rest 10s, awake 1s
+== results
+        requests: 148
+              ok: 148
+     success_pct: 100.0
+        under_1s: 144
+    under_1s_pct: 97.3
+          p50_ms: 184
+          p95_ms: 741
+          max_ms: 1450
+    idle_cpu_pct: 89
+  suspend_failed: 0
+| Actors | Workers | Rest / awake | Runs | Requests | Success | Wakes under 1 s | p95 per run | Longest | Idle CPU | Meets SLOs? |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 4 | 2 | 10 s / 1 s | 1 | 67 | 100.00% | 98.51% | 0.29 s | 1.25 s | 90% | Yes |
+| 5 | 2 | 10 s / 1 s | 2 | 209 | 100.00% | 97.13% | 0.29-0.80 s | 1.56 s | 90% | Yes |
+| 6 | 2 | 10 s / 1 s | 2 | 246 | 100.00% | 98.78% | 0.52-0.57 s | 1.20 s | 89% | Yes |
+| 7 | 2 | 10 s / 1 s | 2 | 291 | 100.00% | 97.59% | 0.71-0.74 s | 1.78 s | 89% | Yes |
+| 8 | 2 | 10 s / 1 s | 1 | 128 | 100.00% | 89.84% | 1.26 s | 2.74 s | 88% | Misses SLO 2 |
+| 12 | 2 | 10 s / 1 s | 1 | 190 | 100.00% | 80.53% | 2.75 s | 4.15 s | 86% | Misses SLO 2 |
+| 16 | 2 | 10 s / 1 s | 1 | 236 | 97.88% | 70.13% | 3.28 s | 5.14 s | 84% | Misses SLO 1, SLO 2 |
+| 32 | 2 | 10 s / 1 s | 1 | 425 | 62.35% | 43.02% | 4.30 s | 5.34 s | 77% | Misses SLO 1, SLO 2 |
