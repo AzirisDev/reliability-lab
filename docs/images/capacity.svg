@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Success rate and share of wakes under 1 second, by number of agents">
+<rect width="800" height="460" fill="#ffffff"/>
+<text x="56.0" y="28.0" fill="#191919" font-size="18" text-anchor="start" font-weight="600">Wakes become slow before requests fail</text>
+<text x="56.0" y="48.0" fill="#666666" font-size="13" text-anchor="start" font-weight="400">Agents sharing 2 workers. Each is awake for 1 s, then rests for about 10 s.</text>
+<circle cx="61" cy="70" r="5" fill="#257de0"/>
+<text x="72.0" y="74.0" fill="#191919" font-size="12" text-anchor="start" font-weight="400">Requests that succeeded</text>
+<circle cx="261" cy="70" r="5" fill="#f47230"/>
+<text x="272.0" y="74.0" fill="#191919" font-size="12" text-anchor="start" font-weight="400">Successful wakes under 1 second</text>
+<rect x="56.0" y="96" width="129.9" height="308" fill="#f3f3f3"/>
+<text x="64.0" y="378.0" fill="#191919" font-size="12" text-anchor="start" font-weight="600">Meets both</text>
+<text x="64.0" y="394.0" fill="#191919" font-size="12" text-anchor="start" font-weight="400">up to 7 agents</text>
+<line x1="56" x2="650" y1="404.0" y2="404.0" stroke="#c2c2c2"/>
+<text x="48.0" y="408.0" fill="#666666" font-size="12" text-anchor="end" font-weight="400">40%</text>
+<line x1="56" x2="650" y1="352.7" y2="352.7" stroke="#e7e7e7"/>
+<text x="48.0" y="356.7" fill="#666666" font-size="12" text-anchor="end" font-weight="400">50%</text>
+<line x1="56" x2="650" y1="301.3" y2="301.3" stroke="#e7e7e7"/>
+<text x="48.0" y="305.3" fill="#666666" font-size="12" text-anchor="end" font-weight="400">60%</text>
+<line x1="56" x2="650" y1="250.0" y2="250.0" stroke="#e7e7e7"/>
+<text x="48.0" y="254.0" fill="#666666" font-size="12" text-anchor="end" font-weight="400">70%</text>
+<line x1="56" x2="650" y1="198.7" y2="198.7" stroke="#e7e7e7"/>
+<text x="48.0" y="202.7" fill="#666666" font-size="12" text-anchor="end" font-weight="400">80%</text>
+<line x1="56" x2="650" y1="147.3" y2="147.3" stroke="#e7e7e7"/>
+<text x="48.0" y="151.3" fill="#666666" font-size="12" text-anchor="end" font-weight="400">90%</text>
+<line x1="56" x2="650" y1="96.0" y2="96.0" stroke="#e7e7e7"/>
+<text x="48.0" y="100.0" fill="#666666" font-size="12" text-anchor="end" font-weight="400">100%</text>
+<line x1="56" x2="650" y1="101.1" y2="101.1" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="658.0" y="105.1" fill="#666666" font-size="12" text-anchor="start" font-weight="400">SLO 1 target 99%</text>
+<line x1="56" x2="650" y1="121.7" y2="121.7" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="658.0" y="125.7" fill="#666666" font-size="12" text-anchor="start" font-weight="400">SLO 2 target 95%</text>
+<text x="56.0" y="422.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">0</text>
+<text x="130.2" y="422.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">4</text>
+<text x="204.5" y="422.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">8</text>
+<text x="278.8" y="422.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">12</text>
+<text x="353.0" y="422.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">16</text>
+<text x="427.2" y="422.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">20</text>
+<text x="501.5" y="422.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">24</text>
+<text x="575.8" y="422.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">28</text>
+<text x="650.0" y="422.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">32</text>
+<text x="353.0" y="448.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">Number of agents</text>
+<polyline points="130.2,96.0 148.8,96.0 167.4,96.0 185.9,96.0 204.5,96.0 278.8,96.0 353.0,106.9 650.0,289.3" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130.2" cy="96.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="148.8" cy="96.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="167.4" cy="96.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="185.9" cy="96.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="204.5" cy="96.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="278.8" cy="96.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="353.0" cy="106.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="650.0" cy="289.3" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="658.0" y="293.3" fill="#191919" font-size="12" text-anchor="start" font-weight="600">62.4%</text>
+<polyline points="130.2,103.7 148.8,110.7 167.4,102.3 185.9,108.3 204.5,136.8 278.8,196.0 353.0,249.3 650.0,388.5" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130.2" cy="103.7" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="148.8" cy="110.7" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="167.4" cy="102.3" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="185.9" cy="108.3" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="204.5" cy="136.8" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="278.8" cy="196.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="353.0" cy="249.3" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="650.0" cy="388.5" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="658.0" y="392.5" fill="#191919" font-size="12" text-anchor="start" font-weight="600">43.0%</text>
+</svg>

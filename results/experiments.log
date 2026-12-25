@@ -1,0 +1,86 @@
+workerpool.ate.dev/parking patched (no change)
+deployment "parking" successfully rolled out
+##### default, 16:08:06 UTC
+== preparing 16 actors
+== 16 actors, 2 workers, 240s, rest 10s, awake 1s
+== results
+        requests: 318
+              ok: 308
+     success_pct: 96.86
+        under_1s: 219
+    under_1s_pct: 71.1
+          p50_ms: 490
+          p95_ms: 2892
+          max_ms: 4608
+    idle_cpu_pct: 84
+  suspend_failed: 0
+           setup: default
+deployment.apps/atenet-router patched
+Waiting for deployment "atenet-router" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "atenet-router" rollout to finish: 1 old replicas are pending termination...
+deployment "atenet-router" successfully rolled out
+##### parking 10 s, 16:12:48 UTC
+== preparing 16 actors
+== 16 actors, 2 workers, 240s, rest 10s, awake 1s
+== results
+        requests: 323
+              ok: 320
+     success_pct: 99.07
+        under_1s: 217
+    under_1s_pct: 67.81
+          p50_ms: 544
+          p95_ms: 2620
+          max_ms: 7967
+    idle_cpu_pct: 84
+  suspend_failed: 0
+           setup: parking 10 s
+deployment.apps/atenet-router patched
+Waiting for deployment "atenet-router" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "atenet-router" rollout to finish: 1 old replicas are pending termination...
+deployment "atenet-router" successfully rolled out
+##### parking off, 16:17:29 UTC
+== preparing 16 actors
+== 16 actors, 2 workers, 240s, rest 10s, awake 1s
+== results
+        requests: 359
+              ok: 217
+     success_pct: 60.45
+        under_1s: 217
+    under_1s_pct: 100.0
+          p50_ms: 175
+          p95_ms: 272
+          max_ms: 338
+    idle_cpu_pct: 87
+  suspend_failed: 0
+           setup: parking off
+deployment.apps/atenet-router patched
+Waiting for deployment "atenet-router" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "atenet-router" rollout to finish: 1 old replicas are pending termination...
+deployment "atenet-router" successfully rolled out
+workerpool.ate.dev/parking patched
+Waiting for deployment "parking" rollout to finish: 3 of 4 updated replicas are available...
+deployment "parking" successfully rolled out
+##### 4 workers, 16:22:19 UTC
+== preparing 16 actors
+== 16 actors, 4 workers, 240s, rest 10s, awake 1s
+== results
+        requests: 335
+              ok: 335
+     success_pct: 100.0
+        under_1s: 330
+    under_1s_pct: 98.51
+          p50_ms: 175
+          p95_ms: 683
+          max_ms: 1563
+    idle_cpu_pct: 84
+  suspend_failed: 0
+           setup: 4 workers
+| Setup | Actors | Workers | Rest / awake | Runs | Requests | Success | Wakes under 1 s | p95 per run | Longest | Idle CPU | Meets SLOs? |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| default | 16 | 2 | 10 s / 1 s | 1 | 318 | 96.86% | 71.10% | 2.89 s | 4.61 s | 84% | Misses SLO 1, SLO 2 |
+| parking 10 s | 16 | 2 | 10 s / 1 s | 1 | 323 | 99.07% | 67.81% | 2.62 s | 7.97 s | 84% | Misses SLO 2 |
+| parking off | 16 | 2 | 10 s / 1 s | 1 | 359 | 60.45% | 100.00% | 0.27 s | 0.34 s | 87% | Misses SLO 1 |
+| 4 workers | 16 | 4 | 10 s / 1 s | 1 | 335 | 100.00% | 98.51% | 0.68 s | 1.56 s | 84% | Yes |
+##### back to the defaults: 2 workers, normal parking
+workerpool.ate.dev/parking patched
+deployment "parking" successfully rolled out

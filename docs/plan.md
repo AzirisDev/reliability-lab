@@ -1,7 +1,7 @@
 # Reliability lab for Agent Substrate
 
 Portfolio project plan, saved 23 December 2026.
-Status: **phase 3 done.**
+Status: **phase 4 done.**
 
 To continue in a new session, attach this file and say:
 "Read this plan and guide me through phase 1, one step at a time."
@@ -105,12 +105,12 @@ Starting targets. Change them after a baseline test, and write down why.
 
 ## Phase 4: Find the limit
 
-- [ ] Start with the repo's `demos/parking/load.sh`
-- [ ] Write a k6 test that sends requests to many actors
-- [ ] Add a small script that suspends actors after they answer
-- [ ] Keep 2 workers and raise the actors: 2, 4, 8, 16, 32
-- [ ] Repeat each test at least 3 times
-- [ ] Pick the largest size that still meets both SLOs
+- [x] Start with the repo's `demos/parking/load.sh`
+- [x] Write a k6 test that sends requests to many actors
+- [x] Add a small script that suspends actors after they answer
+- [x] Keep 2 workers and raise the actors: 2, 4, 8, 16, 32
+- [x] Repeat the tests near the limit (8 agents: 3 runs, 5 to 7 agents: 2 runs)
+- [x] Pick the largest size that still meets both SLOs
 
 | Actors | Workers | Success rate | Wake p95 | Longest wait | Meets SLO? |
 |---|---|---|---|---|---|

@@ -1,0 +1,5 @@
+run,actors,workers,rest_s,awake_s,duration_s,requests,ok,success_pct,under_1s,under_1s_pct,p50_ms,p95_ms,max_ms,idle_cpu_pct,suspend_failed,setup
+20261225T160821Z-a16,16,2,10,1,240,318,308,96.86,219,71.1,490,2892,4608,84,0,default
+20261225T161303Z-a16,16,2,10,1,240,323,320,99.07,217,67.81,544,2620,7967,84,0,parking 10 s
+20261225T161744Z-a16,16,2,10,1,240,359,217,60.45,217,100.0,175,272,338,87,0,parking off
+20261225T162234Z-a16,16,4,10,1,240,335,335,100.0,330,98.51,175,683,1563,84,0,4 workers
