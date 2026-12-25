@@ -57,7 +57,7 @@
             "type": "prometheus",
             "uid": "prometheus"
           },
-          "expr": "sum(increase(atenet_router_route_duration_seconds_count{pod=~\"atenet-router.*\",ate_router_outcome=\"ok\"}[$__range])) / sum(increase(atenet_router_route_duration_seconds_count{pod=~\"atenet-router.*\",ate_router_outcome!=\"cancelled\"}[$__range]))",
+          "expr": "sum(increase(atenet_router_route_duration_seconds_count{pod=~\"atenet-router.*\",ate_router_outcome=\"ok\"}[$__range])) / sum(increase(atenet_router_route_duration_seconds_count{pod=~\"atenet-router.*\",ate_router_outcome!~\"cancelled|not_found|denied\"}[$__range]))",
           "legendFormat": "",
           "instant": true,
           "range": false
