@@ -76,6 +76,8 @@ spec:
               subPath: provider.yaml
             - name: dashboards
               mountPath: /dashboards
+            - name: alerts
+              mountPath: /etc/grafana/provisioning/alerting
       volumes:
         - name: provisioning
           configMap:
@@ -83,6 +85,9 @@ spec:
         - name: dashboards
           configMap:
             name: grafana-dashboards
+        - name: alerts
+          configMap:
+            name: grafana-alerts
 ---
 apiVersion: v1
 kind: Service
@@ -94,4 +99,3 @@ spec:
   ports:
     - port: 3000
       targetPort: 3000
-

@@ -29,6 +29,7 @@ Both use `atenet_router_route_duration_seconds` from the router.
 |---|---|---|---|
 | 2 actors on 2 workers | 100% (914 of 914) | 100% | 0.22 s |
 | 4 actors on 2 workers | 99.18% (966 of 974) | about 90% | about 2 s |
+| 4 actors on 2 workers, 360 seconds | 98.73% (1868 of 1892) | not recorded | not recorded |
 
 The healthy system meets both targets easily, so I kept them. Missing SLO 2
 with 4 busy actors is a capacity problem, not a reason to lower the target.

@@ -667,6 +667,114 @@
           "placement": "bottom"
         }
       }
+    },
+    {
+      "id": 10,
+      "type": "timeseries",
+      "title": "Error budget burn rate (5 min)",
+      "description": "1 means exactly on budget. The alert limit is 1.5 (dashed line).",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "prometheus"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 21,
+        "w": 24,
+        "h": 7
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "min": 0,
+          "custom": {
+            "lineWidth": 2,
+            "fillOpacity": 10,
+            "showPoints": "never",
+            "thresholdsStyle": {
+              "mode": "dashed"
+            }
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "red",
+                "value": 1.5
+              }
+            ]
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "SLO 1"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "blue"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "SLO 2"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "orange"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "prometheus"
+          },
+          "expr": "(sum(rate(atenet_router_route_duration_seconds_count{pod=~\"atenet-router.*\",ate_router_outcome!~\"ok|cancelled|not_found|denied\"}[5m])) / sum(rate(atenet_router_route_duration_seconds_count{pod=~\"atenet-router.*\",ate_router_outcome!~\"cancelled|not_found|denied\"}[5m]))) / 0.01",
+          "legendFormat": "SLO 1",
+          "instant": false,
+          "range": true
+        },
+        {
+          "refId": "B",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "prometheus"
+          },
+          "expr": "(1 - sum(rate(atenet_router_route_duration_seconds_bucket{pod=~\"atenet-router.*\",ate_router_resume=\"triggered\",le=~\"1|1.0\"}[5m])) / sum(rate(atenet_router_route_duration_seconds_count{pod=~\"atenet-router.*\",ate_router_resume=\"triggered\"}[5m]))) / 0.05",
+          "legendFormat": "SLO 2",
+          "instant": false,
+          "range": true
+        }
+      ],
+      "options": {
+        "tooltip": {
+          "mode": "multi"
+        },
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        }
+      }
     }
   ]
 }

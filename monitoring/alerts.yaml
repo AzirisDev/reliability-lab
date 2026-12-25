@@ -1,0 +1,76 @@
+# Alerts on burn rate: how fast the error budget is being used.
+# 1 = exactly on budget. 1.5 = the 1-hour budget is gone in 40 minutes.
+# Both windows must be over the limit: 5m shows that it is a real problem,
+# 2m makes the alert clear soon after recovery.
+# The query returns 1 (too fast) or 0 (fine, or no traffic).
+apiVersion: 1
+groups:
+  - orgId: 1
+    name: slo-burn-rate
+    folder: Reliability lab
+    interval: 30s
+    rules:
+      - uid: slo1-burn
+        title: "SLO 1: too many requests fail"
+        condition: B
+        for: 1m
+        noDataState: NoData
+        execErrState: Error
+        labels:
+          severity: warning
+        annotations:
+          summary: "Requests are failing too often to stay within the 1% error budget."
+          description: "Check whether workers are full, then whether actors or components are down."
+        data:
+          - refId: A
+            relativeTimeRange: {from: 600, to: 0}
+            datasourceUid: prometheus
+            model:
+              refId: A
+              instant: true
+              range: false
+              expr: |-
+                  ((sum(rate(atenet_router_route_duration_seconds_count{pod=~"atenet-router.*",ate_router_outcome!~"ok|cancelled|not_found|denied"}[5m])) / sum(rate(atenet_router_route_duration_seconds_count{pod=~"atenet-router.*",ate_router_outcome!~"cancelled|not_found|denied"}[5m]))) / 0.01 > bool 1.5)
+                  *
+                  ((sum(rate(atenet_router_route_duration_seconds_count{pod=~"atenet-router.*",ate_router_outcome!~"ok|cancelled|not_found|denied"}[2m])) / sum(rate(atenet_router_route_duration_seconds_count{pod=~"atenet-router.*",ate_router_outcome!~"cancelled|not_found|denied"}[2m]))) / 0.01 > bool 1.5)
+                  or vector(0)
+          - refId: B
+            datasourceUid: __expr__
+            model:
+              refId: B
+              type: threshold
+              expression: A
+              conditions:
+                - evaluator: {type: gt, params: [0]}
+      - uid: slo2-burn
+        title: "SLO 2: too many slow wakes"
+        condition: B
+        for: 1m
+        noDataState: NoData
+        execErrState: Error
+        labels:
+          severity: warning
+        annotations:
+          summary: "More than 7.5% of wakes take over 1 second. The budget is 5%."
+          description: "Check whether requests are waiting for a worker (Parked requests, Worker CPU booked)."
+        data:
+          - refId: A
+            relativeTimeRange: {from: 600, to: 0}
+            datasourceUid: prometheus
+            model:
+              refId: A
+              instant: true
+              range: false
+              expr: |-
+                  ((1 - sum(rate(atenet_router_route_duration_seconds_bucket{pod=~"atenet-router.*",ate_router_resume="triggered",le=~"1|1.0"}[5m])) / sum(rate(atenet_router_route_duration_seconds_count{pod=~"atenet-router.*",ate_router_resume="triggered"}[5m]))) / 0.05 > bool 1.5)
+                  *
+                  ((1 - sum(rate(atenet_router_route_duration_seconds_bucket{pod=~"atenet-router.*",ate_router_resume="triggered",le=~"1|1.0"}[2m])) / sum(rate(atenet_router_route_duration_seconds_count{pod=~"atenet-router.*",ate_router_resume="triggered"}[2m]))) / 0.05 > bool 1.5)
+                  or vector(0)
+          - refId: B
+            datasourceUid: __expr__
+            model:
+              refId: B
+              type: threshold
+              expression: A
+              conditions:
+                - evaluator: {type: gt, params: [0]}

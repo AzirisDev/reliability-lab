@@ -1,7 +1,7 @@
 # Reliability lab for Agent Substrate
 
 Portfolio project plan, saved 23 December 2026.
-Status: **phase 2 done.**
+Status: **phase 3 done.**
 
 To continue in a new session, attach this file and say:
 "Read this plan and guide me through phase 1, one step at a time."
@@ -89,11 +89,11 @@ Starting targets. Change them after a baseline test, and write down why.
 | Requests reach their actor | 99% | Router results with outcome `ok`, divided by all valid requests |
 | Sleeping actors wake quickly | 95% under 1 second | Route time where `ate.router.resume` is `triggered` |
 
-- [ ] Run a light baseline test and record normal values
-- [ ] Decide which outcomes count as failures (at least `no_capacity`, `unavailable`, `timeout` and `resume_error`) and which don't (such as `cancelled`)
-- [ ] Write the SLO document: target, reason, error budget
-- [ ] Add one alert for "using up the error budget too fast"
-- [ ] Trigger the alert on purpose and take a screenshot
+- [x] Run a light baseline test and record normal values
+- [x] Decide which outcomes count as failures (at least `no_capacity`, `unavailable`, `timeout` and `resume_error`) and which don't (such as `cancelled`)
+- [x] Write the SLO document: target, reason, error budget
+- [x] Add one alert for "using up the error budget too fast"
+- [x] Trigger the alert on purpose and take a screenshot
 
 **Notes**
 
