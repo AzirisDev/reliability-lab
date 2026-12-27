@@ -1,0 +1,15 @@
+10:46:18  counted to 5
+10:46:18  suspended (mode: default)
+10:46:19  woke up and counted to 8
+10:46:19  BREAK: killing worker ate-demo-parking/parking-78cd4786d5-rggvb
+10:46:19  sending a request every second until the actor answers again
+10:46:19  user sees HTTP 503: actor ate-demo-parking/crash-default unavailable: AssignWorker prerequisite not met for Actor: ate-demo-parking/crash-default (got: ACTOR_STATE_CRASHE | actor: CRASHED
+10:46:19  marked as CRASHED after 0s. Your turn: recover it in another window.
+10:46:54  RECOVERED: the actor answers with 1
+
+mode:               default
+down for:           35s
+count before crash: 8
+count after:        1 (includes the request that woke it)
+counts lost:        8
+saved to results/failures/worker-default-20261227T104615Z.log

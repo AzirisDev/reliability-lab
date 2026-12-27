@@ -1,0 +1,15 @@
+10:45:06  counted to 5
+10:45:06  suspended (mode: sync)
+10:45:07  woke up and counted to 8
+10:45:07  BREAK: killing worker ate-demo-parking/parking-78cd4786d5-68lll
+10:45:07  sending a request every second until the actor answers again
+10:45:07  user sees HTTP 503: actor ate-demo-parking/crash-sync unavailable: AssignWorker prerequisite not met for Actor: ate-demo-parking/crash-sync (got: ACTOR_STATE_CRASHED, wan | actor: CRASHED
+10:45:07  marked as CRASHED after 0s. Your turn: recover it in another window.
+10:45:41  RECOVERED: the actor answers with 6
+
+mode:               sync
+down for:           34s
+count before crash: 8
+count after:        6 (includes the request that woke it)
+counts lost:        3
+saved to results/failures/worker-sync-20261227T104502Z.log
