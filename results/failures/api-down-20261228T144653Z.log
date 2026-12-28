@@ -1,0 +1,11 @@
+14:46:56  before: api-awake is running, api-asleep is suspended
+14:46:56  BREAK: stopping all copies of ate-api-server
+14:47:02  api-awake: HTTP 503, actor ate-demo-parking/api-awake unavailable (after 5.026589s)
+14:47:02  api-asleep: HTTP 503, actor ate-demo-parking/api-asleep unavailable (after 5.028896s)
+14:47:57  RECOVER: starting 2 copies again
+14:48:05  api-awake: HTTP 200 (after 1.070658s)
+14:48:05  api-asleep: HTTP 200 (after 1.335797s)
+14:48:07  Kubernetes reports the API server as ready, 10s after the start command
+api-awake: 11 of 13 requests failed, answered again 8s after the start command
+api-asleep: 11 of 13 requests failed, answered again 8s after the start command
+saved to results/failures/api-down-20261228T144653Z.log
