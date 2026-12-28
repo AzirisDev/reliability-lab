@@ -1,7 +1,7 @@
 # Reliability lab for Agent Substrate
 
 Portfolio project plan, saved 23 December 2026.
-Status: **phase 4 done.**
+Status: **phase 5 done.**
 
 To continue in a new session, attach this file and say:
 "Read this plan and guide me through phase 1, one step at a time."

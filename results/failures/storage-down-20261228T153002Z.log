@@ -1,0 +1,31 @@
+15:30:06  store-sync: count 3, safely stored, SUSPENDED
+15:30:07  store-default: count 3, safely stored, SUSPENDED
+15:30:07  BREAK: stopping the snapshot storage
+--- suspend with --mode=sync
+15:30:08  store-sync: count 4
+15:31:08  store-sync: suspend FAILED after 60s, state SUSPENDING
+15:31:09  store-sync, next request: HTTP 503, actor ate-demo-parking/store-sync unavailable: AssignWorker prerequisite not met for Actor: ate-demo-parking/store-sync (got: ACTOR_STATE_SUSPENDING, want ACTOR_STATE_SUSPENDED), state SUSPENDING
+--- suspend the default way
+15:31:40  store-default: count 4
+15:31:40  store-default: suspend reported SUCCESS after 0s, state SUSPENDED
+15:31:41  store-default, next request: count 5, state RUNNING
+15:31:41  store-default: suspend reported SUCCESS after 0s, state SUSPENDED
+--- a brand-new actor, created during the outage
+15:31:44  store-new, first request: count 1, state RUNNING
+--- waiting: snapshots should be uploaded about 5 minutes after a suspend
+15:31:45  oldest snapshot not in storage: 129s, actors overdue: 0, failed uploads: no data
+15:32:15  oldest snapshot not in storage: 159s, actors overdue: 0, failed uploads: no data
+15:32:45  oldest snapshot not in storage: 189s, actors overdue: 0, failed uploads: no data
+15:33:16  oldest snapshot not in storage: 219s, actors overdue: 0, failed uploads: no data
+15:33:46  oldest snapshot not in storage: 249s, actors overdue: 0, failed uploads: no data
+15:34:17  oldest snapshot not in storage: 279s, actors overdue: 0, failed uploads: no data
+15:34:47  oldest snapshot not in storage: 309s, actors overdue: 6, failed uploads: no data
+15:35:18  oldest snapshot not in storage: 339s, actors overdue: 6, failed uploads: no data
+15:35:48  oldest snapshot not in storage: 369s, actors overdue: 6, failed uploads: no data
+15:36:18  oldest snapshot not in storage: 399s, actors overdue: 6, failed uploads: 1
+15:36:49  oldest snapshot not in storage: 429s, actors overdue: 6, failed uploads: 2
+15:37:19  RECOVER: starting the storage again
+15:37:20  the storage is ready
+15:37:35  oldest snapshot not in storage: 474s, actors overdue: 9
+15:37:50  oldest snapshot not in storage: 5s, actors overdue: 0
+saved to results/failures/storage-down-20261228T153002Z.log
