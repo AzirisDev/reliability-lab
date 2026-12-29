@@ -11,7 +11,9 @@ and then rest for about 10. 7 was the largest size that met both targets, and
 Each agent sends a request, stays awake for 1 second, is suspended, and rests
 for about 10 seconds (5 to 15). k6 plays the agents. Each worker runs one agent
 at a time. Tested on 25 December 2026 on one machine, see
-[environment](environment.md).
+[environment](environment.md). A third run with 6 agents was added on 29
+December. It was the slowest of the three (95.5% under 1 second), so the margin
+at 6 agents is small.
 
 Targets: 99% of requests succeed, and 95% of wakes take under 1 second. The
 times here are measured by k6, so they include slightly more than the router
@@ -23,7 +25,7 @@ metric used for the [SLOs](slo.md).
 |---|---|---|---|---|---|---|
 | 4 | 1 | 67 | 100% | 98.5% | 0.29 s | Yes |
 | 5 | 2 | 209 | 100% | 97.1% | 0.29-0.80 s | Yes |
-| 6 | 2 | 246 | 100% | 98.8% | 0.52-0.57 s | Yes |
+| 6 | 3 | 558 | 100% | 97.0% | 0.52-0.93 s | Yes |
 | 7 | 2 | 291 | 100% | 97.6% | 0.71-0.74 s | Yes |
 | 8 | 3 | 465 | 100% | 92.0% | 1.21-1.30 s | No, too slow |
 | 12 | 1 | 190 | 100% | 80.5% | 2.75 s | No, too slow |

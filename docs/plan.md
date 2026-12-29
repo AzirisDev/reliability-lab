@@ -176,11 +176,11 @@ The project's SLO guide says that when `atelet` becomes unreachable, **no metric
 
 ## Phase 7: Publish
 
-- [ ] README: the question, a diagram, main results, how to run it
-- [ ] Capacity report with one graph
-- [ ] SLO document, 3 runbooks and 3 postmortems
+- [x] README: the question, a diagram, main results, how to run it
+- [x] Capacity report with one graph
+- [x] SLO document, 3 runbooks and 3 postmortems
 - [ ] A short video: break something, see the alert, recover
-- [ ] A section called "What this lab doesn't prove"
+- [x] A section called "What this lab doesn't prove"
 
 ### Suggested repo layout
 

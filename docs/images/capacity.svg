@@ -47,10 +47,10 @@
 <circle cx="353.0" cy="106.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
 <circle cx="650.0" cy="289.3" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
 <text x="658.0" y="293.3" fill="#191919" font-size="12" text-anchor="start" font-weight="600">62.4%</text>
-<polyline points="130.2,103.7 148.8,110.7 167.4,102.3 185.9,108.3 204.5,136.8 278.8,196.0 353.0,249.3 650.0,388.5" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130.2,103.7 148.8,110.7 167.4,111.6 185.9,108.3 204.5,136.8 278.8,196.0 353.0,249.3 650.0,388.5" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="130.2" cy="103.7" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
 <circle cx="148.8" cy="110.7" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<circle cx="167.4" cy="102.3" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="167.4" cy="111.6" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
 <circle cx="185.9" cy="108.3" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
 <circle cx="204.5" cy="136.8" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
 <circle cx="278.8" cy="196.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
