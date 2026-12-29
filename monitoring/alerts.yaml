@@ -74,3 +74,34 @@ groups:
               expression: A
               conditions:
                 - evaluator: {type: gt, params: [0]}
+      # Not an SLO: users notice nothing, but a lost node would lose work.
+      # Uploads normally start 5 minutes after a suspend, so 6 minutes is late.
+      # Without data from atelet this alert reports "no data" and not "fine".
+      - uid: storage-overdue
+        title: "Storage: work is not being saved"
+        condition: B
+        for: 30s
+        noDataState: NoData
+        execErrState: Error
+        labels:
+          severity: warning
+        annotations:
+          summary: "A snapshot has not reached the storage for more than 6 minutes."
+          description: "Losing the node now would lose recent work. See runbooks/storage-down.md."
+        data:
+          - refId: A
+            relativeTimeRange: {from: 600, to: 0}
+            datasourceUid: prometheus
+            model:
+              refId: A
+              instant: true
+              range: false
+              expr: max(atelet_snapshot_undurable_age_max_seconds)
+          - refId: B
+            datasourceUid: __expr__
+            model:
+              refId: B
+              type: threshold
+              expression: A
+              conditions:
+                - evaluator: {type: gt, params: [360]}

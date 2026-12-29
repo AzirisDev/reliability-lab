@@ -70,5 +70,6 @@ the upload, which could not finish.
 ## Actions
 
 - [x] Write a runbook: [storage down](../runbooks/storage-down.md)
-- [ ] Alert when a snapshot has not reached the storage for more than 6 minutes
-- [ ] Put the age of the oldest unsafe snapshot on the dashboard
+- [x] Alert when a snapshot has not reached the storage for more than 6 minutes:
+      [tested, fires after 6 min 26 s](../docs/improvement.md)
+- [x] Put the age of the oldest unsafe snapshot on the dashboard

@@ -1,7 +1,7 @@
 # Reliability lab for Agent Substrate
 
 Portfolio project plan, saved 23 December 2026.
-Status: **phase 5 done.**
+Status: **phase 6 done.**
 
 To continue in a new session, attach this file and say:
 "Read this plan and guide me through phase 1, one step at a time."
@@ -168,9 +168,9 @@ The project's SLO guide says that when `atelet` becomes unreachable, **no metric
 
 ## Phase 6: Improve one thing
 
-- [ ] Choose the weakest result from phases 4 and 5
-- [ ] Fix it: for example, more router copies, a better parking limit, a faster runbook or the probe
-- [ ] Repeat the same test and compare
+- [x] Choose the weakest result from phases 4 and 5
+- [x] Fix it: for example, more router copies, a better parking limit, a faster runbook or the probe
+- [x] Repeat the same test and compare
 
 **Done when:** I have one honest before/after number.
 

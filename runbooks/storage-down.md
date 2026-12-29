@@ -1,12 +1,13 @@
 # Runbook: the snapshot storage is down
 
-**Alert or symptom:** there is no alert for this yet. Signs to look for:
+**Alert or symptom:** "Storage: work is not being saved" is firing. It takes
+about 6 minutes, so these signs can appear earlier:
 
 - `kubectl ate suspend actor --mode=sync` hangs, and the actor stays in
   `SUSPENDING`.
 - "SLO 2: too many slow wakes" may fire, because a hanging suspend keeps a
   worker busy.
-- Snapshots are overdue (see below).
+- "Oldest work not in the storage" on the dashboard climbs past 5 minutes.
 
 **What users see:** almost nothing at first. The danger is hidden: recent work
 exists only on the node. If the node is lost now, that work is lost.
@@ -54,7 +55,7 @@ reached the storage. Up to about 300 is normal. The second should be 0.
 ## How to confirm it is fixed
 
 1. `atelet` uploads the waiting snapshots by itself. The overdue number returns
-   to 0, in our test within 30 seconds.
+   to 0, in our test within 30 seconds. The alert clears within about a minute.
 2. No actor is stuck in `SUSPENDING`:
    `kubectl ate get actors -a ate-demo-parking`.
 
